@@ -62,8 +62,9 @@ architecture is still soft.
 | 7 - Release | Release Manager, DevOps, Sysadmin | Go / no-go |
 | 8 - Operations | Sysadmin, Engineering Manager | No exit gate; runs continuously |
 
-**Phases 1 to 7 each end in a named gate, and every gate is a human decision.** That's the through-line
-with the execution tiers: agents do the work, a person decides whether it advances.
+**Phases 1 to 7 each end in a named gate.** A person decides the PRD, the wireframes and go / no-go.
+The orchestrator enforces the rest, and stops for a person when a gate would cut or defer scope. That's
+the through-line with the execution tiers: agents do the work, a person makes the calls that matter.
 
 Phases 2 and 3 overlap deliberately. Requirements and architecture inform each other, and running
 them strictly one after the other produces either an architecture built for requirements that
@@ -137,7 +138,7 @@ most. It is not the result of a measurement, and no role has been removed and re
 19 Project Manager.
 
 **Context-dependent** - 04, 08, 09, 12 have no separate junior variant, but can run with a junior
-model for implementation once the design is settled, senior for the design and the review pass.
+scope for implementation once the design is settled, senior for the design and the review pass.
 
 That makes 7 senior-only, 8 with a junior variant, and 4 context-dependent: 19.
 

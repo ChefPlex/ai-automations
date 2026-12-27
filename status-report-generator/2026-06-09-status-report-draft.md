@@ -17,7 +17,7 @@ REAL LOOK AND FEEL, BUT THE FOLLOWING IS BASED ON FAKE DATA
 | Color | Evidence for it | Source |
 |--------|-----------------|--------|
 | GREEN | 23 of 37 services complete; non-payments track on target for June 19; budget on track | Meeting notes (June 9), RAID log |
-| YELLOW | Payments team (billing pipeline) not committed to June 15 and estimates a 3-week slip to July 1; escalation decision pending by Wednesday EOD; two cipher suite issues in QA, root cause known | Meeting notes, Slack export |
+| YELLOW | Payments team (billing pipeline) not committed to June 15 and estimates a 2-week slip to July 1; escalation decision pending by Wednesday EOD; two cipher suite issues in QA, root cause known | Meeting notes, Slack export |
 | RED | If billing slips to July 1, it lands on the annual compliance audit window opening July 1, and June 30 is a hard date for evidence packages | Slack export (Marcus, Tue 9:03 AM) |
 
 **Previous status:** GREEN
@@ -27,7 +27,7 @@ REAL LOOK AND FEEL, BUT THE FOLLOWING IS BASED ON FAKE DATA
 
 ## 2. Summary
 
-The TLS modernization program is 23 of 37 services complete and on track for all workstreams except the billing pipeline. The payments team lead has not confirmed the June 15 deadline and estimates a 3-week delay, which would land on the compliance audit window opening July 1. If a firm commitment is not received by Wednesday EOD, the program will escalate to VP. Two minor cipher suite issues found in QA validation this week are in progress and not blocking.
+The TLS modernization program is 23 of 37 services complete and on track for all workstreams except the billing pipeline. The payments team lead has not confirmed the June 15 deadline and estimates a 2-week delay, which would land on the compliance audit window opening July 1. If a firm commitment is not received by Wednesday EOD, the program will escalate to VP. Two minor cipher suite issues found in QA validation this week are in progress and not blocking.
 
 ---
 
@@ -78,7 +78,7 @@ The TLS modernization program is 23 of 37 services complete and on track for all
 
 | # | Type | Description | Owner | Mitigation / Resolution | Status Change |
 |---|------|-------------|-------|------------------------|---------------|
-| R-14 | RISK | Billing pipeline TLS upgrade - payments team (Raj) estimates 3-week slip from June 15 to ~July 1. If confirmed, creates compliance gap with the audit window opening July 1. | Casey | Direct outreach to Raj underway. If no firm commitment by Wednesday June 10 EOD, escalate to VP. Raj committed to provide his full plan by Friday June 12. | **NEW this period** |
+| R-14 | RISK | Billing pipeline TLS upgrade - payments team (Raj) estimates 2-week slip from June 15 to ~July 1. If confirmed, creates compliance gap with the audit window opening July 1. | Casey | Direct outreach to Raj underway. If no firm commitment by Wednesday June 10 EOD, escalate to VP. Raj committed to provide his full plan by Friday June 12. | **NEW this period** |
 | I-07 | ISSUE | Cipher suite issues on reporting-service and data-export - non-compliant cipher configuration identified during QA validation. Same root cause as api-gateway (old cipher list in config template). Not blocking completed services but required for program close. | Dev | Root cause confirmed; config template fix in progress. Target June 19. | Ongoing |
 | R-09 | RISK | Legacy service inventory completeness | Casey | Final inventory confirmed at 37 services. | **CLOSED June 8** |
 

@@ -17,7 +17,7 @@ TPM CALL
 GREEN  : 23 of 37 services complete; non-payments track on target for
          June 19; budget on track. (Meeting notes, RAID log)
 YELLOW : Payments team (billing pipeline) not committed to June 15 and
-         estimates a 3-week slip to July 1; escalation decision pending by
+         estimates a 2-week slip to July 1; escalation decision pending by
          Wednesday EOD; two cipher suite issues in QA, root cause known.
          (Meeting notes, Slack export)
 RED    : If billing slips to July 1, it lands on the annual compliance
@@ -35,7 +35,7 @@ supports RED.
 ----------
 The TLS modernization program is 23 of 37 services complete and on track for
 all workstreams except the billing pipeline. The payments team lead has not
-confirmed the June 15 deadline and estimates a 3-week delay, which would land
+confirmed the June 15 deadline and estimates a 2-week delay, which would land
 on the audit window opening July 1. If a firm commitment is not received
 by Wednesday EOD, the program will escalate to VP. Two minor cipher suite
 issues found in QA validation this week are in progress and not blocking.
@@ -102,7 +102,7 @@ Audit evidence packages (all services)      Casey +  June 30     AT RISK
 7. RISKS AND ISSUES
 -------------------
 R-14  RISK  [NEW]
-  Billing pipeline TLS upgrade - payments team (Raj) estimates 3-week slip
+  Billing pipeline TLS upgrade - payments team (Raj) estimates 2-week slip
   from June 15 to ~July 1. If confirmed, creates compliance gap with the
   audit window opening July 1.
   Owner: Casey

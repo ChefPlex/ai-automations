@@ -55,7 +55,9 @@ answers a different question, and knowing the shape is more useful than knowing 
 
 - **NIST AI Risk Management Framework** - a US risk-function framework, widely referenced well
   outside the US. Its **Generative AI Profile (AI 600-1, July 2024)** sets out 12 risk categories
-  specific to generative systems.
+  specific to generative systems. A draft successor, renamed the Super Intelligence Risk Management
+  Framework 2.0, has been [open for comment](https://www.nist.gov/itl/ai-risk-management-framework)
+  since 9 December 2026.
 
 ### Binding regulation
 
@@ -124,14 +126,14 @@ for a standard, and why a standard won't tell you which activities to hand over.
 
 ## The through-line
 
-All four documents are one argument, and it's the same one this repo opens with: **the tools are
+These frameworks are one argument, and it's the same one this repo opens with: **the tools are
 not about replacing judgment, they're about removing mechanical work so there's more time for the
 work that actually requires it.**
 
 The execution tiers make that concrete by forcing every activity onto exactly one rung, in writing,
 with a named owner. The mapping method is how you produce that map. The delivery framework is what
 it looks like when the approach is built out fully for one function. The tool matrix is what to buy
-once you know where the work is.
+once you know where the work is. The governance template is how you keep all of it accountable.
 
 Read in that order if you are starting from nothing. Start with the tool matrix if someone has
 already bought the license and is asking why nothing improved.

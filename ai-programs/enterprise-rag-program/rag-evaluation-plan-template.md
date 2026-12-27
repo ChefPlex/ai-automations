@@ -14,8 +14,8 @@ The artifact that decides whether any of the other numbers mean anything, and th
 |---|---|
 | Question count | 100 minimum to start, 300+ before general availability |
 | Sourced from real users | 100% |
-| Has a known correct answer | 100% |
-| Has a known source document | 100% |
+| Has a known correct answer (a refusal counts) | 100% |
+| Has a known source document | 100% of answerable questions |
 | Includes unanswerable questions | 10-15% |
 | Includes permission-boundary questions | 5-10% |
 | Reviewed by a subject matter expert | 100% |

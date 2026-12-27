@@ -126,7 +126,8 @@ by it.** Lift the roles and steps, not the deadlines.
 | Approve go-live, Low and Medium | | A/R | | C | | C | |
 | Approve go-live, High | I | R | A | C | C | C | |
 | Risk acceptance, High | A/R | C | C | C | | C | |
-| Exception or waiver | A | R | C | C | | C | |
+| Exception or waiver, High | I | R | A | C | | C | |
+| Exception or waiver, Medium | I | A/R | | C | | C | |
 | Monitoring and drift | | I | | A/R | | | R |
 | Incident response | I | C | I | A/R | | R | R |
 | Stop or disengage | I | A/R | I | R | | R | R |
@@ -428,10 +429,11 @@ Use this as an aid for a conversation with your auditor or counsel, not as a com
 **NIST AI RMF 1.0** ([AI 100-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf), January 2023)
 is voluntary. Its functions are GOVERN, MAP, MEASURE and MANAGE, and *"GOVERN is a cross-cutting
 function that is infused throughout AI risk management and enables the other functions of the
-process."* This template is mostly GOVERN. Version 1.0 is current as of October 2026, and NIST says *"The AI
-RMF 1.0 is being revised as part of the White House AI Action Plan"*
-([nist.gov](https://www.nist.gov/itl/ai-risk-management-framework), as of October 2026). Expect the
-GOVERN numbering cited here to shift when the revision lands. The
+process."* This template is mostly GOVERN. Version 1.0 is still the last final
+version as of December 2026. On 9 December 2026 NIST released a draft successor, renamed the Super
+Intelligence Risk Management Framework (SI RMF) 2.0, with comments open until 8 February 2027
+([nist.gov](https://www.nist.gov/itl/ai-risk-management-framework), as of December 2026). Recheck the
+numbers and quotations cited here when it is final. The
 [Generative AI Profile, AI 600-1](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) (July
 2024) lists twelve generative AI risks, among them confabulation, data privacy, information security
 and value chain and component integration: a good checklist for the High impact assessment.
@@ -461,8 +463,10 @@ It also rewrote the AI literacy duty in Article 4. The original asked providers 
 *"to their best extent, a sufficient level of AI literacy"*. The amended text says they *"shall take
 measures to support the development of AI literacy"*, and adds: *"This obligation does not require
 providers or deployers to guarantee any specific level of AI literacy of any individual."* Training
-stays in the control set either way. No consolidated text of the amended Act was found as of October
-2026, so read both.
+stays in the control set either way. The Commission's
+[AI Act Explorer](https://ai-act-service-desk.ec.europa.eu/en/ai-act-explorer) shows the amended Act in
+one text, based on the EUR-Lex consolidated version of 27 July 2026. The two Official Journal texts
+remain the legally authentic ones.
 
 **The high-risk deployer duties are not live yet, but classification under Article 6 needs an
 inventory first.** Build the inventory and rubric before December 2027, not during it. Original-text
@@ -510,8 +514,8 @@ them only in expense reports and one only in a vendor's release notes.
 wrong policy numbers, a promise the company cannot keep, a reply to the wrong customer. Agents catch
 4 of 20. That is not a gate; it is a log. The tier 4 label is withdrawn, and the drafter is limited to
 internal use while three changes go in: rejecting a draft is a single click that opens a blank reply,
-the queue routes only drafts that mention money or coverage through the gate, and each approval
-records the agent. The retest catches 18 of 20. The tier 4 label goes back on.
+drafts that mention money or coverage also go to a second, named reviewer, and each approval
+records the agent. Every draft still waits for the handling agent's approval before it is sent. The retest catches 18 of 20. The tier 4 label goes back on.
 
 **The claims-triage model.** It ranks incoming claims for adjuster attention. The intake answers yes to
 question 8: it affects how fast a claimant gets a decision on an insurance benefit. The use-case owner

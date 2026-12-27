@@ -2,7 +2,7 @@
 
 **A sequencing guide for AI and DevOps tooling, ordered by return rather than by hype.**
 
-Ratings current as of **August 2026**. Check that date before relying on any row. AI tooling moves
+Ratings current as of **August 2026**; the Grok Build and Make rows were rechecked in December 2026. Check that date before relying on any row. AI tooling moves
 faster than any static document, and a matrix presented as current when it's eighteen months old
 does more damage than no matrix at all.
 
@@ -67,7 +67,7 @@ AI augments a working system instead of amplifying a broken one.**
 - **Claude (app and API).** Drafting, synthesis, spec writing, code generation. Start here.
 - **Slack-native canvas automation.** Persistent briefings and multi-source aggregation, for teams
   already living in Slack.
-- **Cursor, to evaluate.** Whole-repo context. Meaningfully better than file-level completion for
+- **Grok Build (formerly Cursor), to evaluate.** Whole-repo context. Meaningfully better than file-level completion for
   refactoring. Rated `Evaluate`, not `Use Now`, in the matrix below.
 - **Agentic coding tools, supervised.** An agent makes the multi-file change and runs the tests; a
   person reviews every merge. The review gate is what makes it safe to use now.
@@ -111,12 +111,12 @@ those wins are what buys the credibility to spend real money in phase 4.
 | Playwright | E2E test automation | No automated coverage, releases feel risky | Use Now | 2 | Free | 1 to 2 weeks |
 | Codecov | Test coverage | No visibility into what is tested | Use Now | 2 | Free for public repos | 1 day |
 | Semgrep | SAST | SAST findings too noisy to act on | Use Now | 2 | Free Community | 1 to 2 days |
-| Make | Workflow automation | Data in five tools, status updates are manual theater | Use Now | 3 | ~$9/mo | 1 to 2 weeks |
+| Make | Workflow automation | Data in five tools, status updates are manual theater | Use Now | 3 | ~$12/mo | 1 to 2 weeks |
 | Zapier | Workflow automation | Simple trigger-action integrations, fast | Use Now | 3 | Free tier limited | Hours |
 | Claude (app / API) | AI, general purpose | Manual drafting, synthesis, spec writing at scale | Use Now | 4 | ~$20/mo, API usage | Immediate |
 | Slack canvas automation | AI, Slack-native | Status updates manual, signal aggregation ad hoc | Use Now | 4 | Vendor dependent | 1 to 2 weeks |
 | Agentic coding tools (supervised) | AI, agentic coding | Multi-file changes, tests and refactors done by an agent, with a person reviewing every merge | Use Now | 4 | Subscription or API usage | Days |
-| Cursor | AI code editor | Refactors and large codebases need whole-repo context | Evaluate | 4 | ~$20/mo | Days |
+| Grok Build (formerly Cursor) | AI code editor | Refactors and large codebases need whole-repo context | Evaluate | 4 | Free tier; paid plans vary | Days |
 | Vanta | Compliance automation | SOC 2 / HIPAA evidence collection is manual | Evaluate | 5 | Enterprise | 2 to 4 weeks |
 | Perplexity | AI research | LLM research lacks citations | Evaluate | 5 | ~$20/mo | Immediate |
 | Trivy (IaC scanning) / Checkov | IaC security | Infra misconfigs not caught until deployed | Evaluate | 5 | Free | 1 day |
@@ -133,7 +133,7 @@ those wins are what buys the credibility to spend real money in phase 4.
 it scales from simple triggers to multi-step conditional logic without a rewrite. Use Zapier for
 simple flows and prototyping.
 
-**Cursor over file-level completion for complex work.** The gap is refactoring and large codebases,
+**Grok Build over file-level completion for complex work.** The gap is refactoring and large codebases,
 where whole-repo context is the whole game. For greenfield autocomplete the difference is small.
 
 **Enterprise LLM tiers are `Watch`, not `Use Now`, and this is deliberate.** Buying org-wide before

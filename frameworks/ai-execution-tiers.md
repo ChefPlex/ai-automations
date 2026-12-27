@@ -9,7 +9,7 @@ That's not a disclaimer at the front of a document that goes on to argue the opp
 design constraint, and it decides what the tiers are allowed to say. A model built to remove
 headcount would push every activity as far down the ladder as it would go and treat tier 5 as the
 finish line. This one does not. **The tiers exist to find the work that was never worth a person's
-attention, so that the person can go do the work that's** - the judgment, the relationships, the
+attention, so that the person can go do the work that is** - the judgment, the relationships, the
 decisions with consequences, the problems nobody has specified yet.
 
 **A human is always in the loop.** They edit, they approve, and they remain part of the solution.
@@ -120,8 +120,10 @@ manipulated **text published to inform the public on matters of public interest.
 
 🔑 **What matters here is the carve-out.** The labelling obligation doesn't apply where the content
 **has undergone human review or editorial control and a named person or organization holds editorial
-responsibility** - and the guidance is explicit that such review must be **substantive, not limited
-to superficial matters or cursory approval.**
+responsibility** - and the [Commission's guidelines](https://digital-strategy.ec.europa.eu/en/library/guidelines-transparency-obligations-providers-and-deployers-ai-systems)
+(20 July 2026) are explicit that such review must be **substantive, not limited to superficial matters
+or cursory approval.** The review also has to come last: if AI makes a substantive change after
+sign-off, the exception no longer applies (paragraph 136).
 
 Read that against the failure mode above:
 
@@ -138,7 +140,7 @@ editorial responsibility.**
 
 ⚠️ **This is a framework note, not legal advice, and it's a moving target** - the Act has since
 been amended by the Digital Omnibus on AI ([Regulation (EU) 2026/1744 of 8 July 2026](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng)), which among
-other changes gives providers whose systems were already on the market a transitional period for
+other changes gave providers whose systems were already on the market until 2 December 2026 to meet
 the marking obligations. **Verify scope and current obligations with counsel** rather than
 against this paragraph. The point worth carrying is structural: **the honesty of your human-review
 gate is now something you may have to demonstrate, not merely assert.**

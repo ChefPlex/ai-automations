@@ -1,6 +1,6 @@
 # prog-team Orchestrator Agent
 
-This agent runs the prog-team workflow. It spawns one role agent at a time and manages the handoffs between them.
+This agent runs the prog-team workflow. It spawns role agents in order, in parallel where their inputs allow, and manages the handoffs between them.
 
 ---
 
@@ -8,7 +8,7 @@ This agent runs the prog-team workflow. It spawns one role agent at a time and m
 
 The orchestrator:
 1. **Reads the project idea** from `idea.md`
-2. **Spawns role agents** one at a time, following the workflow in `high-level-flow.md`
+2. **Spawns role agents** in the order set by `high-level-flow.md`, in parallel where their inputs allow
 3. **Selects the agent tier** (Senior or Junior) based on the task type (see Agent Tier Selection below)
 4. **Writes and runs scripts** for computational tasks instead of reasoning through them item by item
 5. **Passes context** from one role to the next
@@ -18,7 +18,7 @@ The orchestrator:
 9. **Handles approval gates** by consulting the Business Stakeholder
 10. **Generates the final deliverables** in `final-product/`
 
-**Delegation depth: one level below the orchestrator.** The orchestrator is the only spawner. Every role definition (02 to 19j) ends with the same *Delegation depth* section: a spawned role does not spawn, call or sub-delegate to another agent. If the orchestrator itself runs as a spawned agent, the tree is main session, then orchestrator, then role, and never deeper. This is prose, not enforcement. Roles are spawned as `general-purpose` agents, which hold the `Agent` tool, so the sentence in the role definition is the whole control.
+**Delegation depth: one level below the orchestrator.** The orchestrator is the only spawner. Every role definition (02 to 19j) ends with the same *Delegation depth* section: a spawned role does not spawn, call or sub-delegate to another agent. If the orchestrator itself runs as a spawned agent, the tree is main session, then orchestrator, then role, and never deeper. This is prose, not enforcement. Roles are spawned as `general-purpose` agents, which hold the `Agent` tool, so the sentence in the role definition is the whole control in these files. Claude Code can enforce the limit: leave `Agent` out of a role's tool list, or cap nesting with `CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH` ([subagent docs](https://code.claude.com/docs/en/sub-agents), read December 2026).
 
 ---
 
