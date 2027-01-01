@@ -54,8 +54,8 @@ architecture is still soft.
 | Phase | Key roles | Gate |
 |---|---|---|
 | 1 - Ideation & Strategy | Stakeholder, PM | PRD approval |
-| 2 - Requirements *(overlaps 3)* | PM, BA, UX Researcher | Story approval |
-| 3 - Architecture *(overlaps 2)* | Security Architect, Software Architect | Architecture approval |
+| 2 - Requirements *(overlaps 3)* | PM, BA, UX Researcher | Stories reviewed and approved by the PM role |
+| 3 - Architecture *(overlaps 2)* | Security Architect, Software Architect | Threat model, then architecture after the architect's challenge |
 | 4 - Design | UX/UI Designer | Wireframe approval |
 | 5 - Engineering | Backend, Frontend, Mobile, DevOps | Phase exit criteria |
 | 6 - QA | QA Lead, QA Automation, Manual Tester | QA sign-off |
