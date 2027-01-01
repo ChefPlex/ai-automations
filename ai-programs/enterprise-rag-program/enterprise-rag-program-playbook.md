@@ -22,6 +22,8 @@ The vector database is not the RAG program. If the terms in the rest of this pla
 
 ## Phases
 
+![Bar chart of a 24-week RAG program in nine phases that overlap on purpose, from program definition in weeks 1 to 2 to enterprise launch in weeks 20 to 24, with scaling ongoing after that. Data work starts in week 3, before the architecture is fully approved, and quality tests start in week 8, before the first working version is finished.](images/rag-program-schedule.png)
+
 | Phase | Duration | Primary outcome |
 |---|---:|---|
 | 0. Program Definition | Weeks 1-2 | Business case, scope, ownership, success metrics, oversharing review started |
