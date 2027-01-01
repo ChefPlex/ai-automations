@@ -210,6 +210,8 @@ onto the model, it is the point of the model.
 For each activity, in order. In questions 1 to 4, the first answer that stops the sequence sets
 the tier. Question 5 then checks the result.
 
+![Decision tree that sorts one activity into five tiers, from human-only to AI-only, by asking who decides, who authors, who initiates and whether there is a real gate. A final question keeps anything irreversible or outbound out of tier 5 and sends it to a tier 4 gate that blocks until approved and records who approved.](images/execution-tiers.png)
+
 1. **Would we accept this decision being made without a human?** No → **tier 1**.
 2. **Does a human need to author the substance, or only direct it?** Author → **tier 2**.
    Direct → continue.

@@ -51,6 +51,8 @@ Security is role 07 and runs before the architect, because a threat model writte
 
 ## The 8 phases
 
+![Flowchart of eight delivery phases, from an idea to operations. The stakeholder approves the requirements document, the wireframes and the go or no-go. Two internal checks can hold the work: the architect's challenge before architecture, and the Engineering Manager's check before engineering.](images/multi-agent-delivery.png)
+
 | Phase | Lead roles | Ends with |
 |:---|:---|:---|
 | 1 - Ideation and Strategy | 01, 02 | PRD (product requirements document) approval by the stakeholder |
